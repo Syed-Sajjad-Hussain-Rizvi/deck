@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('/assets/img/bg1.png') no-repeat center center/cover;
+}
+
+.row {
+  min-height: 100vh;
+}
+
+/* Left Side */
+.left-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  min-height: 100vh;
+}
+
+.left-box img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Right Side */
+
+.content{
+  background-color: #070A1E;
+  padding: 10px 19px;
+}
+
+
+.right-box {
+  padding: 60px;
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* H1 BG */
+.h1-box {
+  background: linear-gradient(to left, #070A1E, #02030A);
+  width: 100%;
+  color: #CFAC3B;
+  display: inline-block;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+}
+
+/* H3 BG */
+.h3-box {
+  background: linear-gradient(to left, #070A1E, #02030A);
+  color: #CFAC3B;
+  display: inline-block;
+  padding: 8px 12px;
+  margin-bottom: 15px;
+}
+
+/* Paragraph */
+.para  {
+  color: #CFAC3B !important;
+  font-size:26px;
+  line-height: 1.6; 
+  font-family: k2D;
+  list-style-type: none;
+  animation: fadeInUp 1s ease-out;
+}
+
+/* Animations */
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.left-box {
+  animation: fadeInLeft 1s ease-out;
+}
+
+.left-box img {
+  transition: transform 0.3s ease-out;
+}
+
+.left-box img:hover {
+  transform: scale(1.05);
+}
+
+.right-box {
+  animation: fadeInRight 1s ease-out;
+}
+
+.content {
+  animation: fadeInUp 0.8s ease-out 0.3s backwards;
+  transition: all 0.3s ease-out;
+}
+
+.h1-box {
+  animation: fadeInUp 0.8s ease-out 0.4s backwards;
+  transition: all 0.3s ease-out;
+}
+
+.h1-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(207, 172, 59, 0.1);
+}
+
+.h3-box {
+  animation: fadeInUp 0.8s ease-out 0.5s backwards;
+  transition: all 0.3s ease-out;
+}
+
+.h3-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(207, 172, 59, 0.1);
+}
